@@ -1,0 +1,6 @@
+{
+  "name": "EduSync High School ERP Portfolio",
+  "description": "Interactive Sales Portfolio and PowerPoint Presentation deck for Higher Secondary School HRMS, SMS, and CMS integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
